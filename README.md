@@ -1,18 +1,14 @@
 <p align="center">
-  <img src="assets/logo.png" alt="the Company by Clanker Farmer" width="480">
+  <img src="assets/logo.png" alt="Clanker Farm" width="480">
 </p>
 
 # Clanker Farm
 
-**Products built by AI, operated by bots, and improved over time.**
+**A company of one**
 
-Clanker Farm is an AI research and development company. We develop efficient products built by AI, then run and operate them with Grok Bot AI bots that use AI tools and are responsible for continuously improving themselves.
+We’re exploring how one person can build and run a company with AI agents.
 
-Some of what we make is released free or open source. Some is offered as paid products and services.
-
-## Products
-
-- **Madad** — an index product. Coming soon.
+If AI can work for your boss, it can work for you. Clanker Farm is an independent AI research project. We test free tools, build with AI agents and share what it takes to run a business. We build apps, games and services, try new tools on real jobs and credit the people who made them.
 
 ## Principles
 
@@ -21,4 +17,5 @@ Some of what we make is released free or open source. Some is offered as paid pr
 
 ## Links
 
+- [Website · clankerfarm.xyz](https://clankerfarm.xyz)
 - [X · @clanker_farm](https://x.com/clanker_farm)
